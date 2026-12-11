@@ -131,3 +131,7 @@ export function AmazonLogo({ small }) {
     </span>
   )
 }
+
+export function FlipkartLogo({ small }) {
+  return <span className={`platform-logo flipkart-logo ${small ? 'sm' : ''}`}>F</span>
+}

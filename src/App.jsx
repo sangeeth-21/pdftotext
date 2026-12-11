@@ -1,10 +1,11 @@
 import { useState } from 'react'
 import MeeshoReader from './meesho/MeeshoReader.jsx'
 import AmazonReader from './amazon/AmazonReader.jsx'
-import { AmazonLogo, MeeshoLogo } from './ui.jsx'
+import FlipkartReader from './flipkart/FlipkartReader.jsx'
+import { AmazonLogo, FlipkartLogo, MeeshoLogo } from './ui.jsx'
 import './App.css'
 
-const READERS = { Meesho: MeeshoReader, Amazon: AmazonReader }
+const READERS = { Meesho: MeeshoReader, Amazon: AmazonReader, Flipkart: FlipkartReader }
 
 export default function App() {
   const [platform, setPlatform] = useState(null)
@@ -79,13 +80,21 @@ function PlatformPicker({ onPick }) {
           </span>
           <span className="platform-arrow" aria-hidden>→</span>
         </button>
+        <button className="platform-card" onClick={() => onPick('Flipkart')}>
+          <FlipkartLogo />
+          <span className="platform-body">
+            <span className="platform-name">Flipkart</span>
+            <span className="platform-hint">Invoice + label PDF · size from invoice</span>
+          </span>
+          <span className="platform-arrow" aria-hidden>→</span>
+        </button>
       </div>
 
       <ol className="steps">
         <li>
           <span className="step-n">01</span>
           <b>Upload</b>
-          <span>The Meesho or Amazon label PDF, as downloaded.</span>
+          <span>The Meesho, Amazon or Flipkart label PDF, as downloaded.</span>
         </li>
         <li>
           <span className="step-n">02</span>

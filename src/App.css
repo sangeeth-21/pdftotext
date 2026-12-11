@@ -267,3 +267,6 @@ h2 { font-size: 0.95rem; font-weight: 600; letter-spacing: -0.005em; }
 @media (max-width: 640px) { .stat:nth-child(5) { border-left: 0; } }
 .line-tags:empty { display: none; }
 @media (max-width: 640px) { .stats > .stat:nth-child(5):last-child { grid-column: span 2; } }
+
+/* Flipkart */
+.flipkart-logo { background: #2874f0; color: #ffe500; font-style: italic; }
