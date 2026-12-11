@@ -6,7 +6,7 @@
 const ROW_TOLERANCE = 2.5 // points: text items within this y-distance share a line
 
 // Group pdf.js text items into visual lines, top to bottom, each sorted left to right.
-function toLines(items) {
+export function toLines(items) {
   const sorted = items
     .filter((it) => it.str && it.str.trim())
     .map((it) => ({ str: it.str.trim(), x: it.transform[4], y: it.transform[5] }))

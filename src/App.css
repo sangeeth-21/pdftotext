@@ -246,3 +246,24 @@ h2 { font-size: 0.95rem; font-weight: 600; letter-spacing: -0.005em; }
 .breakdown { border-top: 1px solid var(--rule); padding-top: 14px; display: grid; gap: 8px; }
 .breakdown-title { font-family: var(--mono); font-size: 0.72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
 .sku-desc { font-size: 0.82rem; color: var(--ink-2); line-height: 1.4; }
+
+/* Amazon */
+.amazon-logo { background: #232f3e; padding: 4px; }
+.amazon-logo svg { display: block; }
+.output li { align-items: flex-start; }
+.line-text { flex: 1; min-width: 0; }
+.line-tags { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 4px; flex-shrink: 0; font-family: var(--sans); }
+.tag { font-size: 0.72rem; font-weight: 600; line-height: 1; padding: 4px 7px; border-radius: 999px; background: var(--rule); color: var(--ink-2); white-space: nowrap; }
+.tag-multi { background: #e3ecfb; color: #1f4c99; }
+.tag-qty { background: var(--ink); color: #fff; }
+.tag-repl { background: var(--accent-soft); color: #03683b; }
+.sku-inputs { display: grid; grid-template-columns: 1fr 76px; gap: 8px; }
+.stats:has(> :nth-child(5)) { grid-template-columns: repeat(5, 1fr); }
+@media (max-width: 640px) {
+  .output li { flex-wrap: wrap; }
+  .line-tags { justify-content: flex-start; width: 100%; padding-left: 30px; }
+  .stats:has(> :nth-child(5)) { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) { .stat:nth-child(5) { border-left: 0; } }
+.line-tags:empty { display: none; }
+@media (max-width: 640px) { .stats > .stat:nth-child(5):last-child { grid-column: span 2; } }
